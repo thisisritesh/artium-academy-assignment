@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">Ritesh Gupta - Artium Academy Assignment</string>
+    <string name="artium">ARTIUM</string>
+    <string name="academy">ACADEMY</string>
+    <string name="submit_your_practice">Submit Your Practice</string>
+    <string name="upload_successful">Upload Successful!</string>
+    <string name="upload_failed">Upload Failed</string>
+    <string name="retry">Retry</string>
+    <string name="recording_started">Recording started...</string>
+    <string name="record_audio">Record Audio</string>
+    <string name="recording_stopped">Recording stopped</string>
+    <string name="stop_recording">Stop Recording</string>
+    <string name="recorded_file">Recorded File: %1$s</string>
+    <string name="upload_recording">Upload Recording</string>
+</resources>
